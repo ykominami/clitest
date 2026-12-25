@@ -139,7 +139,7 @@ DEPENDENCIES
   rb-readline
   rspec (~> 3.13)
   rspec_junit_formatter
-  rubocop (~> 1.90)
+  rubocop (~> 1.93)
   rubocop-rake
   rubocop-rspec
   rufo
