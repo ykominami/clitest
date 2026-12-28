@@ -116,14 +116,14 @@ GEM
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
-    rufo (0.18.2)
+    rufo (0.18.3)
     stringio (3.2.0)
     thor (1.5.0)
     tsort (0.2.0)
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    yard (0.9.45)
+    yard (0.9.49)
 
 PLATFORMS
   x86_64-linux
